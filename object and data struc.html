@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Object and Array Project</title>
+</head>
+
+<body style="font-family: Arial; padding: 20px;">
+
+    <h2>Object Data Structure and Array</h2>
+    <button onclick="showProject()">Run</button>
+
+    <pre id="output"></pre>
+
+    <script>
+        function showProject() {
+            let output = "";
+
+            // 1. Object
+            let student = {
+                name: "Zubair",
+                age: 13,
+                
+            };
+
+            output += "Student Object:\n";
+            output += "Name: " + student.name + "\n";
+            output += "Age: " + student.age + "\n";
+            output += "Course: " + student.course + "\n\n";
+
+            // 2. Array
+            let fruits = ["Apple", "Mango", "Banana", "Orange"];
+            output += "All Fruits: " + fruits + "\n";
+            output += "First Fruit: " + fruits[0] + "\n";
+            output += "Second Fruit: " + fruits[1] + "\n\n";
+
+            // 3. join()
+            output += "Fruit List (joined): " + fruits.join(", ") + "\n\n";
+
+            // 4. pop()
+            let lastFruit = fruits.pop();
+            output += "Removed Fruit (pop): " + lastFruit + "\n";
+            output += "Fruits after pop: " + fruits + "\n\n";
+
+            // 5. Function to display array
+            output += "Displaying array elements:\n";
+            for (let i = 0; i < fruits.length; i++) {
+                output += "Index " + i + ": " + fruits[i] + "\n";
+            }
+
+            document.getElementById("output").textContent = output;
+        }
+    </script>
+</body>
+
+</html>
